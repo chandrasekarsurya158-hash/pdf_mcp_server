@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "pdf-mcp-server": {
+      "type": "stdio",
+      "command": "C:\\Users\\SRINIVASAN C\\Downloads\\pdf-mcp-server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\SRINIVASAN C\\Downloads\\pdf-mcp-server\\server.py"
+      ]
+    }
+  }
+}
